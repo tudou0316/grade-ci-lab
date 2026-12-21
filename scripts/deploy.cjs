@@ -1,4 +1,5 @@
 'use strict';
+const fetch = require('node-fetch');
 
 const fs = require('node:fs');
 const path = require('node:path');
